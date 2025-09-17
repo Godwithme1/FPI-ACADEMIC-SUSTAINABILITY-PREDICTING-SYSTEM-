@@ -1,0 +1,1 @@
+export default function formatDate(s){ return s }
